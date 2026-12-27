@@ -1,0 +1,10 @@
+{
+  "name": "County Line Land Clearing",
+  "description": "Florida Land Clearing & Demolition, Inc. | Land Clearing, Excavation, Grading & Demolition — Cape Coral, FL 33904\n5252 Willow Ct, Cape Coral, FL 33904 · (239) 910-4488\nLand Clearing • Demolition • Forestry Mulching • Excavation & Grading",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
